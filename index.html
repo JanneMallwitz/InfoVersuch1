@@ -1,20 +1,63 @@
 <!DOCTYPE html>
 <html lang="de">
-  <head>
-    <meta charset="utf-8">
-    <title>Meine Website</title>
-   <style>
-    body {
-      background-image: url("https://images.sportschau.de/image/0ec7a7af-3ca9-4233-bf26-050023a0ac98/AAABmRF8E3I/AAABmKJZ-0g/16x9-big/deutschland-finnland-wagner-100.jpg?width=768");
-      background-repeat: no-repeat;
-      background-size: cover;
-      background-position: top;
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meine Website</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    /* Hintergrund-Video-Container */
+    .video-background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none; /* Damit man nicht aus Versehen ins Video klickt */
+      z-index: -1;
+      overflow: hidden;
+    }
+
+    .video-background iframe {
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    /* Inhalt darüber */
+    .content {
+      position: relative;
+      z-index: 1;
+      color: white;
+      text-align: center;
+      top: 40%;
+      font-size: 2rem;
     }
   </style>
-  </head>
-  <body>
-    <font color="white">
-  <h1>Das ist nur ein Versuch, aber jener Versuch wird klappen.</h1>
-    </font>
-  </body>
+</head>
+<body>
+
+  <!-- Hintergrund YouTube -->
+  <div class="video-background">
+    <iframe 
+      src="https://www.youtube.com/embed/https://www.youtube.com/watch?v=H6P3kJ8nrR8?autoplay=1&mute=1&controls=0&loop=1&playlist=https://www.youtube.com/watch?v=H6P3kJ8nrR8&modestbranding=1&showinfo=0"
+      frameborder="0"
+      allow="autoplay; fullscreen"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <!-- Inhalt -->
+  <div class="content">
+    <h1>Meine Website ist ein video</h1>
+    <p>Das ist ein YouTube-Hintergrund.</p>
+  </div>
+
+</body>
 </html>
