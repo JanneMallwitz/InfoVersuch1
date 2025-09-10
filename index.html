@@ -12,25 +12,27 @@
       overflow: hidden;
     }
 
-    /* Hintergrund-Video-Container */
+   
     .video-background {
       position: fixed;
       top: 0;
       left: 0;
       width: 100%;
       height: 100%;
-      pointer-events: none; /* Damit man nicht aus Versehen ins Video klickt */
       z-index: -1;
       overflow: hidden;
     }
 
+    
     .video-background iframe {
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-    }
-
-    /* Inhalt darüber */
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 120%;
+      height: 120%;
+      transform: translate(-50%, -50%);
+      pointer-events:
+      
     .content {
       position: relative;
       z-index: 1;
@@ -38,26 +40,27 @@
       text-align: center;
       top: 40%;
       font-size: 2rem;
+      text-shadow: 2px 2px 10px black;
     }
   </style>
 </head>
 <body>
 
-  <!-- Hintergrund YouTube -->
+ 
   <div class="video-background">
     <iframe 
-      src="https://www.youtube.com/embed/https://www.youtube.com/watch?v=xvFZjo5PgG0&list=RDxvFZjo5PgG0&start_radio=1autoplay=1&mute=1&controls=0&loop=1&playlist=https://www.youtube.com/watch?v=xvFZjo5PgG0&list=RDxvFZjo5PgG0&start_radio=1modestbranding=1&showinfo=0"
+      src="https://www.youtube.com/embed/YE7VzlLtp-4?autoplay=1&mute=1&controls=0&loop=1&playlist=YE7VzlLtp-4&modestbranding=1&showinfo=0"
       frameborder="0"
       allow="autoplay; fullscreen"
       allowfullscreen>
     </iframe>
   </div>
 
-  <!-- Inhalt -->
   <div class="content">
-    <h1>Meine Website ist ein video</h1>
-    <p>Das ist ein YouTube-Hintergrund.</p>
+    <h1>Test</h1>
+    <p>Das ist ein funktionierender Versuch?.</p>
   </div>
 
 </body>
 </html>
+
